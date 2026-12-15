@@ -7,17 +7,19 @@
 - **Your code, your accounts.** The work happens in your repository and cloud accounts from the first commit.
 - **Senior only.** Everyone on your project has 8+ years.
 
+Engineers who have shipped for teams at Meta, Amazon, GoDaddy and Deque.
+
 What we build, for example: web and mobile apps, AI features, internal tools that replace spreadsheets, integrations between the systems you already use, and rescues of stalled or AI-built software. Any industry, any platform, clients anywhere.
 
 ## Start here
 
-- **[Book a call](https://unicraft.tech)** with the founder, Pawan Yadav, who reads every message.
-- **[Start my project](https://unicraft.tech/en/start)**: one tap and two fields, a fixed price for your country, and the draft agreement by email.
-- **[The Sprint](https://unicraft.tech/en/sprint)**: your first version in your own repository in 10 working days, at a fixed public price.
-- **[The contract](https://unicraft.tech/en/msa)**: read our MSA before you talk.
+- **[Book a call](https://unicraft.tech/book)** with the founder, Pawan Yadav, who reads every message.
+- **[Start my project](https://unicraft.tech/start)**: one tap and two fields, a fixed price for your country, and the draft agreement by email.
+- **[The Sprint](https://unicraft.tech/sprint)**: your first version in your own repository in 10 working days, at a fixed public price.
+- **[The contract](https://unicraft.tech/msa)**: read our MSA before you talk.
 
 Not ready for a Sprint? Start with the free Plan: a one-page scope, reviewed by a person, with your price in your own currency.
 
-Write to [hello@unicraft.tech](mailto:hello@unicraft.tech) at any hour. Between 08:00 and 23:00 India time you get a reply within 30 minutes.
+Write to [grow.with@unicraft.tech](mailto:grow.with@unicraft.tech) at any hour. Between 08:00 and 23:00 India time you get a reply within 30 minutes.
 
 <sub>Unicraft is the trading name of Bestow Ventures Private Limited, Kanpur, India.</sub>
