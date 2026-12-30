@@ -1,4 +1,4 @@
-<a href="https://unicraft.tech/?utm_source=github"><img src="https://raw.githubusercontent.com/Unicraft-Tech/.github/main/profile/banner.png" alt="Unicraft. Your first version, built and live in 10 working days. Pay after the day-5 demo." width="100%"></a>
+<a href="https://unicraft.tech/?utm_source=github"><img src="https://raw.githubusercontent.com/Unicraft-Tech/.github/main/profile/banner.png" alt="Unicraft. Demo on day 5. Live on day 10. Custom software, fixed price, working days." width="100%"></a>
 
 # Demo on day 5. Live on day 10.
 
